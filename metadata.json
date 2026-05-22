@@ -1,0 +1,6 @@
+{
+  "name": "Wellbeing Tracker",
+  "description": "A beautiful, modern, high-precision Digital Wellbeing & App Usage Tracker with App limits, Grayscale styling, Blocking, and Focus Mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
